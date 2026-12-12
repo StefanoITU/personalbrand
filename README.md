@@ -155,7 +155,7 @@ Via BotTellMe: from idea to working AI prototype, fast.
 
 ### Recent Experience
 
-**DSB** - Product Owner for Data Team (2024)
+**DSB** - Product Owner for Data Team (2024 - June 2026)
 - Built a high-performing data team
 - Real-time data products, ODS and passenger counting systems
 
