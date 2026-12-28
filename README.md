@@ -4,12 +4,12 @@
 
 AI Strategy, Governance & Learning | Fractional Chief AI Officer | Partner, TryZone | Founder, aitrainer.dk | Co-founder, BotTellMe | External Lecturer, IT University of Copenhagen & DIS Study Abroad
 
-> *Get the whole team on board with AI.*
+> *Get your whole team on board with AI.*
 
 📍 Copenhagen, Denmark
 📧 stefano@tryzone.dk
 📱 +45 25291770
-🔗 [LinkedIn](https://www.linkedin.com/in/stefanovincenti) | [TryZone](https://tryzone.dk/) | [aitrainer.dk](https://aitrainer.dk/) | [BotTellMe](https://bottellme.com/) | [Newsletter](https://stefanovincenti.substack.com/) | [ITU profile](https://researcher.itu.dk/p/da/persons/stefano-vincenti-2)
+🔗 [LinkedIn](https://www.linkedin.com/in/stefanovincenti) | [TryZone](https://tryzone.dk/) | [aitrainer.dk](https://aitrainer.dk/en) | [BotTellMe](https://bottellme.com/) | [Newsletter](https://stefanovincenti.substack.com/) | [ITU profile](https://researcher.itu.dk/p/da/persons/stefano-vincenti-2)
 
 ---
 
@@ -19,7 +19,7 @@ AI Strategy, Governance & Learning | Fractional Chief AI Officer | Partner, TryZ
 
 I advise leadership teams on AI strategy and governance, and work as a **fractional Chief AI Officer** for companies that want AI to work in everyday work, with people at the center.
 
-I have 25 years of experience with business-critical IT and digital transformation in Denmark, at organizations such as Saxo Bank, Nexi Group (MitID), BEC, TDC NET, Novo Nordisk, Pandora, Bang & Olufsen and DSB. I teach generative AI and AI agents at the IT University of Copenhagen and DIS Study Abroad, and I run tailored AI programs through [aitrainer.dk](https://aitrainer.dk/).
+I have 25 years of experience with business-critical IT and digital transformation in Denmark, at organizations such as Saxo Bank, Nexi Group (MitID), BEC, TDC NET, Novo Nordisk, Pandora, Bang & Olufsen and DSB. I teach generative AI and AI agents at the IT University of Copenhagen and DIS Study Abroad, and I run tailored AI programs through [aitrainer.dk](https://aitrainer.dk/en).
 
 I am a partner in [TryZone](https://tryzone.dk/), a network of experienced senior consultants helping leaders and teams make change succeed, and co-founder of [BotTellMe](https://bottellme.com/), where we build AI solutions and rapid prototypes.
 
@@ -219,7 +219,7 @@ Master's degree (Laurea) - Economics & Finance (1988-1993)
 
 ## Let's Connect!
 
-Want to get the whole team on board with AI? Let's talk about:
+Want to get your whole team on board with AI? Let's talk about:
 - AI strategy and governance
 - A fractional Chief AI Officer
 - Tailored AI training and workshops

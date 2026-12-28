@@ -9,454 +9,178 @@
 
     <!-- Open Graph / Social Media Meta Tags -->
     <meta property="og:title" content="Stefano Vincenti - AI Strategy, Governance & Learning">
-    <meta property="og:description" content="Fractional Chief AI Officer helping leaders get the whole team on board with AI.">
+    <meta property="og:description" content="Fractional Chief AI Officer helping leaders get their whole team on board with AI.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://stefanoitu.github.io/personalbrand/">
-    <meta property="og:image" content="https://stefanoitu.github.io/personalbrand/Stef%20Bottellme%201.png">
+    <meta property="og:image" content="https://stefanoitu.github.io/personalbrand/assets/stefano-vincenti.jpg">
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Stefano Vincenti - AI Strategy, Governance & Learning">
     <meta name="twitter:description" content="Fractional Chief AI Officer | Partner, TryZone | Founder, aitrainer.dk">
-    <meta name="twitter:image" content="https://stefanoitu.github.io/personalbrand/Stef%20Bottellme%201.png">
+    <meta name="twitter:image" content="https://stefanoitu.github.io/personalbrand/assets/stefano-vincenti.jpg">
 
     <title>Stefano Vincenti - AI Strategy, Governance &amp; Learning</title>
 
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+        /* Fonts are self-hosted, so no visitor data goes to a font provider */
+        @font-face { font-family: 'Poppins'; font-weight: 600; font-display: swap; src: url('assets/fonts/poppins-600-normal.woff2') format('woff2'); }
+        @font-face { font-family: 'Poppins'; font-weight: 700; font-display: swap; src: url('assets/fonts/poppins-700-normal.woff2') format('woff2'); }
+        @font-face { font-family: 'Lora'; font-weight: 400; font-display: swap; src: url('assets/fonts/lora-400-normal.woff2') format('woff2'); }
+        @font-face { font-family: 'Lora'; font-weight: 400; font-style: italic; font-display: swap; src: url('assets/fonts/lora-400-italic.woff2') format('woff2'); }
+        @font-face { font-family: 'Lora'; font-weight: 600; font-display: swap; src: url('assets/fonts/lora-600-normal.woff2') format('woff2'); }
 
+        /* Palette and type follow aitrainer.dk */
         :root {
-            --primary-color: #2563eb;
-            --secondary-color: #1e40af;
-            --accent-color: #3b82f6;
-            --text-color: #1f2937;
-            --text-light: #6b7280;
-            --bg-color: #ffffff;
-            --bg-light: #f9fafb;
-            --border-color: #e5e7eb;
+            --bg: #faf9f5;
+            --bg-muted: #f1efe8;
+            --card: #ffffff;
+            --dark: #262521;
+            --text: #151514;
+            --text-light: #5f5e58;
+            --border: #dfdcd1;
+            --primary: #a95b3d;
+            --primary-hover: #8f4a30;
+            --heading: 'Poppins', Arial, sans-serif;
+            --body: 'Lora', Georgia, serif;
         }
 
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-            line-height: 1.6;
-            color: var(--text-color);
-            background-color: var(--bg-color);
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-
-        /* Header Styles */
-        header {
-            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
-            color: white;
-            padding: 60px 20px;
-            text-align: center;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-        }
-
-        .header-content {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 25px;
-        }
-
-        .profile-image {
-            width: 180px;
-            height: 180px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 5px solid white;
-            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
-            transition: transform 0.3s ease;
-        }
-
-        .profile-image:hover {
-            transform: scale(1.05);
-        }
-
-        .header-text {
-            flex: 1;
-        }
-
-        header h1 {
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-            font-weight: 700;
-        }
-
-        header .subtitle {
-            font-size: 1.25rem;
-            margin-bottom: 20px;
-            opacity: 0.95;
-            font-weight: 400;
-        }
-
-        .contact-info {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 20px;
-            margin-top: 20px;
-            font-size: 0.95rem;
-        }
-
-        .contact-info a {
-            color: white;
-            text-decoration: none;
-            transition: opacity 0.3s;
-        }
-
-        .contact-info a:hover {
-            opacity: 0.8;
-            text-decoration: underline;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+        body { font-family: var(--body); line-height: 1.65; color: var(--text); background: var(--bg); }
+        a { color: var(--primary); }
+        a:hover { color: var(--primary-hover); }
+        a:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; border-radius: 4px; }
+        h1, h2, h3, h4 { font-family: var(--heading); line-height: 1.2; }
+        .container { max-width: 1240px; margin: 0 auto; }
 
         /* Navigation */
-        nav {
-            background-color: var(--bg-light);
-            padding: 15px 0;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            border-bottom: 1px solid var(--border-color);
-        }
+        nav { background: var(--bg); position: sticky; top: 0; z-index: 100; padding: 14px 24px; border-bottom: 1px solid var(--border); }
+        nav .container { display: flex; align-items: center; justify-content: space-between; gap: 12px 32px; }
+        .brand { font-family: var(--heading); font-weight: 700; font-size: 1.2rem; letter-spacing: -0.02em; color: var(--text); text-decoration: none; white-space: nowrap; }
+        nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 28px; }
+        nav ul a { color: var(--text-light); text-decoration: none; font-size: 0.95rem; }
+        nav ul a:hover { color: var(--text); }
 
-        nav ul {
-            list-style: none;
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 30px;
-        }
+        /* Header */
+        header { padding: 72px 24px 80px; }
+        .header-content { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 400px); gap: 72px; align-items: center; }
+        header h1 { font-size: 3.75rem; font-weight: 700; letter-spacing: -0.03em; line-height: 1.02; margin-bottom: 20px; }
+        header .lead { font-family: var(--heading); font-weight: 600; font-size: 1.35rem; line-height: 1.35; margin-bottom: 16px; }
+        header .subtitle { font-size: 1.15rem; color: var(--text-light); margin-bottom: 16px; }
+        .contact-info { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 24px; font-size: 0.98rem; color: var(--text-light); }
+        .contact-links { margin-top: 14px; }
+        .contact-links a { font-family: var(--heading); font-weight: 600; font-size: 0.9rem; text-decoration: none; }
+        .contact-links a:hover { text-decoration: underline; }
+        .profile-image { display: block; width: 100%; height: auto; border-radius: 16px; }
+        figcaption { margin-top: 10px; font-size: 0.8rem; color: var(--text-light); }
 
-        nav a {
-            color: var(--text-color);
-            text-decoration: none;
-            font-weight: 500;
-            transition: color 0.3s;
-        }
+        /* Sections */
+        section { padding: 80px 24px; }
+        section:nth-of-type(even) { background: var(--bg-muted); }
+        section h2 { font-size: 2.25rem; letter-spacing: -0.02em; margin-bottom: 32px; }
+        .subheading { font-size: 1.3rem; font-weight: 600; margin: 48px 0 18px; }
+        .about-content { max-width: 760px; font-size: 1.125rem; }
+        .about-content p + p { margin-top: 20px; }
 
-        nav a:hover {
-            color: var(--primary-color);
-        }
+        /* Cards */
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 24px; }
+        @media (min-width: 861px) { .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+        .skill-card, .experience-item { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 32px; }
+        .skill-card h3 { font-size: 1.25rem; font-weight: 600; margin-bottom: 14px; }
+        .skill-card p { color: var(--text-light); }
+        .skill-card ul { list-style: none; }
+        .skill-card li { padding: 9px 0; border-bottom: 1px solid var(--border); color: var(--text-light); }
+        .skill-card li:last-child { border-bottom: none; padding-bottom: 0; }
+        .experience-item { margin-bottom: 20px; }
+        .experience-item h4 { font-size: 1.2rem; font-weight: 600; margin-bottom: 6px; }
+        .experience-item .role { font-weight: 600; }
+        .experience-item ul { margin: 12px 0 0 20px; }
+        .experience-item li { margin-bottom: 6px; color: var(--text-light); }
+        .experience-item li::marker { color: var(--primary); }
 
-        /* Section Styles */
-        section {
-            padding: 60px 20px;
-        }
+        /* Tags and languages */
+        .tags { display: flex; flex-wrap: wrap; gap: 10px; }
+        .tag { background: var(--card); border: 1px solid var(--border); padding: 6px 14px; border-radius: 8px; font-size: 0.95rem; }
+        .international { margin-top: 24px; font-weight: 600; }
+        .languages { display: flex; flex-wrap: wrap; gap: 24px 48px; }
+        .language-flag { font-size: 1.75rem; }
 
-        section:nth-child(even) {
-            background-color: var(--bg-light);
-        }
-
-        section h2 {
-            font-size: 2rem;
-            margin-bottom: 30px;
-            color: var(--primary-color);
-            text-align: center;
-        }
-
-        section h3 {
-            font-size: 1.5rem;
-            margin: 30px 0 15px 0;
-            color: var(--secondary-color);
-        }
-
-        section h4 {
-            font-size: 1.2rem;
-            margin: 20px 0 10px 0;
-            color: var(--text-color);
-        }
-
-        /* About Section */
-        .about-content {
-            max-width: 800px;
-            margin: 0 auto;
-            text-align: center;
-            font-size: 1.1rem;
-            line-height: 1.8;
-        }
-
-        /* Skills Grid */
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 30px;
-            margin-top: 30px;
-        }
-
-        .services-grid {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-        }
-
-        .services-grid .skill-card {
-            flex: 0 1 calc((100% - 60px) / 3);
-            min-width: 280px;
-        }
-
-        .skill-card {
-            background: white;
-            padding: 30px;
-            border-radius: 10px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-            transition: transform 0.3s, box-shadow 0.3s;
-        }
-
-        .skill-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-        }
-
-        .skill-card h3 {
-            text-align: left;
-            margin-top: 0;
-            font-size: 1.3rem;
-        }
-
-        .skill-card ul {
-            list-style: none;
-            margin-top: 15px;
-        }
-
-        .skill-card li {
-            padding: 8px 0;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .skill-card li:last-child {
-            border-bottom: none;
-        }
-
-        .skill-card li::before {
-            content: "✓ ";
-            color: var(--primary-color);
-            font-weight: bold;
-            margin-right: 8px;
-        }
-
-        /* Experience Section */
-        .experience-item {
-            background: white;
-            padding: 25px;
-            margin-bottom: 20px;
-            border-radius: 8px;
-            border-left: 4px solid var(--primary-color);
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
-        }
-
-        .experience-item h4 {
-            margin-top: 0;
-            color: var(--primary-color);
-        }
-
-        .experience-item .role {
-            font-weight: 600;
-            margin-bottom: 5px;
-        }
-
-        .experience-item ul {
-            margin-top: 10px;
-            margin-left: 20px;
-        }
-
-        .experience-item li {
-            margin-bottom: 8px;
-            color: var(--text-light);
-        }
-
-        /* Tags */
-        .tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-top: 20px;
-        }
-
-        .tag {
-            background-color: var(--accent-color);
-            color: white;
-            padding: 5px 15px;
-            border-radius: 20px;
-            font-size: 0.9rem;
-            display: inline-block;
-        }
-
-        /* Languages */
-        .languages {
-            display: flex;
-            justify-content: center;
-            gap: 40px;
-            margin-top: 30px;
-            flex-wrap: wrap;
-        }
-
-        .language {
-            text-align: center;
-            font-size: 1.1rem;
-        }
-
-        .language-flag {
-            font-size: 2rem;
-            margin-bottom: 10px;
-        }
-
-        /* CTA Section */
-        .cta {
-            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
-            color: white;
-            text-align: center;
-            padding: 60px 20px;
-        }
-
-        .cta h2 {
-            color: white;
-            margin-bottom: 20px;
-        }
-
-        .cta p {
-            font-size: 1.1rem;
-            margin-bottom: 30px;
-            opacity: 0.95;
-        }
-
-        .cta-buttons {
-            display: flex;
-            justify-content: center;
-            gap: 20px;
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            display: inline-block;
-            padding: 12px 30px;
-            background-color: white;
-            color: var(--primary-color);
-            text-decoration: none;
-            border-radius: 5px;
-            font-weight: 600;
-            transition: transform 0.3s, box-shadow 0.3s;
-        }
-
-        .btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-        }
-
-        .btn-secondary {
-            background-color: transparent;
-            border: 2px solid white;
-            color: white;
-        }
+        /* Contact */
+        section.cta { background: var(--dark); color: var(--bg); }
+        .cta p { max-width: 700px; font-size: 1.15rem; margin-bottom: 32px; color: #dcd9ce; }
+        .cta-buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+        .btn { display: inline-block; padding: 12px 28px; border: 1px solid var(--primary); border-radius: 8px; background: var(--primary); color: var(--bg); font-family: var(--heading); font-weight: 600; text-decoration: none; }
+        .btn:hover { background: var(--primary-hover); border-color: var(--primary-hover); color: var(--bg); }
+        .btn-secondary { background: transparent; border-color: #77746a; }
+        .btn-secondary:hover { background: #3a3832; border-color: #a19d91; }
+        .cta a:focus-visible { outline-color: var(--bg); }
 
         /* Footer */
-        footer {
-            background-color: var(--text-color);
-            color: white;
-            text-align: center;
-            padding: 30px 20px;
+        footer { padding: 36px 24px; font-size: 0.95rem; color: var(--text-light); }
+        footer p + p { margin-top: 10px; }
+
+        @media (max-width: 860px) {
+            nav .container { flex-direction: column; align-items: flex-start; }
+            nav ul { gap: 4px 18px; }
+            html { scroll-padding-top: 110px; }
+            header { padding: 40px 24px 56px; }
+            .header-content { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+            figure { max-width: 400px; }
+            header h1 { font-size: 2.6rem; }
+            section { padding: 56px 24px; }
+            section h2 { font-size: 1.8rem; }
+            .skill-card, .experience-item { padding: 24px; }
         }
-
-        footer a {
-            color: var(--accent-color);
-            text-decoration: none;
-        }
-
-        footer a:hover {
-            text-decoration: underline;
-        }
-
-        /* Responsive Design */
-        @media (max-width: 768px) {
-            .profile-image {
-                width: 140px;
-                height: 140px;
-            }
-
-            header h1 {
-                font-size: 2rem;
-            }
-
-            header .subtitle {
-                font-size: 1rem;
-            }
-
-            section h2 {
-                font-size: 1.5rem;
-            }
-
-            .contact-info {
-                flex-direction: column;
-                gap: 10px;
-            }
-
-            .contact-info.contact-links {
-                flex-direction: row;
-                gap: 8px 18px;
-            }
-
-            .services-grid .skill-card {
-                flex-basis: 100%;
-                min-width: 0;
-            }
-
-            nav ul {
-                gap: 15px;
-                font-size: 0.9rem;
-            }
-        }
+        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     </style>
 </head>
 <body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <a href="#top" class="brand">Stefano Vincenti</a>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#specialties">Services</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
     <!-- Header -->
-    <header>
+    <header id="top">
         <div class="container">
             <div class="header-content">
-                <img src="Stef Bottellme 1.png" alt="Stefano Vincenti Profile Picture" class="profile-image">
                 <div class="header-text">
                     <h1>Stefano Vincenti</h1>
-                    <p class="subtitle"><strong>The AI specialist for complex organizations.</strong></p>
+                    <p class="lead">The AI specialist for complex organizations.</p>
                     <p class="subtitle">AI Strategy, Governance &amp; Learning | Fractional Chief AI Officer | Partner, TryZone | Founder, aitrainer.dk | Co-founder, BotTellMe | External Lecturer, IT University of Copenhagen &amp; DIS Study Abroad</p>
-                    <p class="subtitle" style="font-style: italic;">Get the whole team on board with AI.</p>
+                    <p class="subtitle">Get your whole team on board with AI.</p>
                     <div class="contact-info">
                         <span>📍 Copenhagen, Denmark</span>
                         <span>📧 <a href="mailto:stefano@tryzone.dk">stefano@tryzone.dk</a></span>
                         <span>📱 +45 25291770</span>
                     </div>
-                    <div class="contact-info contact-links" style="margin-top: 15px;">
-                        <a href="https://www.linkedin.com/in/stefanovincenti" target="_blank">LinkedIn</a>
-                        <a href="https://tryzone.dk/" target="_blank">TryZone</a>
-                        <a href="https://aitrainer.dk/" target="_blank">aitrainer.dk</a>
-                        <a href="https://bottellme.com/" target="_blank">BotTellMe</a>
-                        <a href="https://stefanovincenti.substack.com/" target="_blank">Newsletter</a>
-                        <a href="https://researcher.itu.dk/p/da/persons/stefano-vincenti-2" target="_blank">ITU profile</a>
+                    <div class="contact-info contact-links">
+                        <a href="https://www.linkedin.com/in/stefanovincenti" target="_blank" rel="noopener">LinkedIn</a>
+                        <a href="https://tryzone.dk/" target="_blank" rel="noopener">TryZone</a>
+                        <a href="https://aitrainer.dk/en" target="_blank" rel="noopener">aitrainer.dk</a>
+                        <a href="https://bottellme.com/" target="_blank" rel="noopener">BotTellMe</a>
+                        <a href="https://stefanovincenti.substack.com/" target="_blank" rel="noopener">Newsletter</a>
+                        <a href="https://researcher.itu.dk/p/da/persons/stefano-vincenti-2" target="_blank" rel="noopener">ITU profile</a>
                     </div>
                 </div>
+                <figure>
+                    <img src="assets/stefano-vincenti-960.webp" srcset="assets/stefano-vincenti-480.webp 480w, assets/stefano-vincenti-960.webp 960w" sizes="(max-width: 860px) min(100vw - 48px, 400px), 400px" width="960" height="1120" alt="Stefano Vincenti smiling at the camera in a dark blue jacket and round black glasses" class="profile-image">
+                    <figcaption>Photo: Ulrik Jantzen</figcaption>
+                </figure>
             </div>
         </div>
     </header>
-
-    <!-- Navigation -->
-    <nav>
-        <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#specialties">Services</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
 
     <!-- About Section -->
     <section id="about">
@@ -464,11 +188,11 @@
             <h2>About Me</h2>
             <div class="about-content">
                 <p><strong>I help leaders and teams turn AI ambitions into organizational reality.</strong></p>
-                <p style="margin-top: 20px;">I advise leadership teams on AI strategy and governance, and work as a <strong>fractional Chief AI Officer</strong> for companies that want AI to work in everyday work &mdash; with people at the center.</p>
-                <p style="margin-top: 20px;">I have 25 years of experience with business-critical IT and digital transformation in Denmark, at organizations such as Saxo Bank, Nexi Group (MitID), BEC, TDC NET, Novo Nordisk, Pandora, Bang &amp; Olufsen and DSB. I teach generative AI and AI agents at the IT University of Copenhagen and DIS Study Abroad, and I run tailored AI programs through <a href="https://aitrainer.dk/">aitrainer.dk</a>.</p>
-                <p style="margin-top: 20px;">I am a partner in <a href="https://tryzone.dk/">TryZone</a>, a network of experienced senior consultants helping leaders and teams make change succeed, and co-founder of <a href="https://bottellme.com/">BotTellMe</a>, where we build AI solutions and rapid prototypes.</p>
-                <p style="margin-top: 20px;">I am independent of Claude, ChatGPT and Microsoft, with deep hands-on expertise in the Microsoft agentic platform.</p>
-                <p style="margin-top: 20px;"><strong>I teach and advise companies so AI becomes a natural part of everyone's work.</strong></p>
+                <p>I advise leadership teams on AI strategy and governance, and work as a <strong>fractional Chief AI Officer</strong> for companies that want AI to work in everyday work &mdash; with people at the center.</p>
+                <p>I have 25 years of experience with business-critical IT and digital transformation in Denmark, at organizations such as Saxo Bank, Nexi Group (MitID), BEC, TDC NET, Novo Nordisk, Pandora, Bang &amp; Olufsen and DSB. I teach generative AI and AI agents at the IT University of Copenhagen and DIS Study Abroad, and I run tailored AI programs through <a href="https://aitrainer.dk/en">aitrainer.dk</a>.</p>
+                <p>I am a partner in <a href="https://tryzone.dk/">TryZone</a>, a network of experienced senior consultants helping leaders and teams make change succeed, and co-founder of <a href="https://bottellme.com/">BotTellMe</a>, where we build AI solutions and rapid prototypes.</p>
+                <p>I am independent of Claude, ChatGPT and Microsoft, with deep hands-on expertise in the Microsoft agentic platform.</p>
+                <p><strong>I teach and advise companies so AI becomes a natural part of everyone's work.</strong></p>
             </div>
         </div>
     </section>
@@ -477,7 +201,7 @@
     <section id="specialties">
         <div class="container">
             <h2>How I Help</h2>
-            <div class="skills-grid services-grid">
+            <div class="skills-grid">
                 <div class="skill-card">
                     <h3>AI for the Whole Team</h3>
                     <ul>
@@ -520,8 +244,8 @@
                     </ul>
                 </div>
             </div>
-            <h3 style="margin-top: 50px; text-align: center;">Popular Courses</h3>
-            <div class="tags" style="justify-content: center;">
+            <h3 class="subheading">Popular Courses</h3>
+            <div class="tags">
                 <span class="tag">Team AI Workflows (two-day live course)</span>
                 <span class="tag">AI Workshop in Copenhagen</span>
                 <span class="tag">Microsoft 365 Copilot</span>
@@ -531,8 +255,8 @@
                 <span class="tag">Cyber Defence with AI Agents</span>
             </div>
 
-            <h3 style="margin-top: 50px; text-align: center;">Focus Areas</h3>
-            <div class="tags" style="justify-content: center;">
+            <h3 class="subheading">Focus Areas</h3>
+            <div class="tags">
                 <span class="tag">AI Strategy</span>
                 <span class="tag">AI Governance</span>
                 <span class="tag">AI Agents</span>
@@ -550,7 +274,7 @@
         <div class="container">
             <h2>Technical Skills</h2>
 
-            <div class="skills-grid services-grid">
+            <div class="skills-grid grid-2">
                 <div class="skill-card">
                     <h3>Microsoft Agentic Platform (Expert)</h3>
                     <ul>
@@ -595,7 +319,7 @@
                 </div>
             </div>
 
-            <h3 style="text-align: center; margin-top: 40px;">Languages</h3>
+            <h3 class="subheading">Languages</h3>
             <div class="languages">
                 <div class="language">
                     <div class="language-flag">🇮🇹</div>
@@ -650,7 +374,7 @@
             </div>
 
             <div class="experience-item">
-                <h4><a href="https://researcher.itu.dk/p/da/persons/stefano-vincenti-2" target="_blank">IT University of Copenhagen</a> &amp; DIS Study Abroad</h4>
+                <h4><a href="https://researcher.itu.dk/p/da/persons/stefano-vincenti-2" target="_blank" rel="noopener">IT University of Copenhagen</a> &amp; DIS Study Abroad</h4>
                 <div class="role">External Lecturer - Generative AI, AI Agents &amp; Industrial Software Engineering (2020 - Present)</div>
                 <ul>
                     <li>ITU Professional Courses: Learn to use AI agents</li>
@@ -669,7 +393,7 @@
                 </ul>
             </div>
 
-            <h3 style="margin-top: 50px;">Career Highlights</h3>
+            <h3 class="subheading">Career Highlights</h3>
 
             <div class="experience-item">
                 <h4>DSB</h4>
@@ -731,8 +455,8 @@
                 </ul>
             </div>
 
-            <h3 style="margin-top: 40px; text-align: center;">Selected Organizations</h3>
-            <div class="tags" style="justify-content: center;">
+            <h3 class="subheading">Selected Organizations</h3>
+            <div class="tags">
                 <span class="tag">LEGO</span>
                 <span class="tag">Novo Nordisk</span>
                 <span class="tag">Saxo Bank</span>
@@ -743,8 +467,8 @@
                 <span class="tag">BEC</span>
                 <span class="tag">Bang &amp; Olufsen</span>
             </div>
-            <h3 style="margin-top: 40px; text-align: center;">Industry Experience</h3>
-            <div class="tags" style="justify-content: center;">
+            <h3 class="subheading">Industry Experience</h3>
+            <div class="tags">
                 <span class="tag">Finance & Banking</span>
                 <span class="tag">Healthcare & Pharma</span>
                 <span class="tag">Retail & FMCG</span>
@@ -755,7 +479,7 @@
                 <span class="tag">Public Sector</span>
             </div>
 
-            <p style="text-align: center; margin-top: 20px; font-weight: 600;">
+            <p class="international">
                 International Experience: Denmark, Netherlands, India, UK, USA, Italy
             </p>
         </div>
@@ -766,7 +490,7 @@
         <div class="container">
             <h2>Education & Certifications</h2>
 
-            <div class="skills-grid">
+            <div class="skills-grid grid-2">
                 <div class="skill-card">
                     <h3>🎓 Stanford University</h3>
                     <p><strong>Technology Entrepreneurship</strong></p>
@@ -794,8 +518,8 @@
                 </div>
             </div>
 
-            <h3 style="margin-top: 40px; text-align: center;">Certifications</h3>
-            <div class="tags" style="justify-content: center;">
+            <h3 class="subheading">Certifications</h3>
+            <div class="tags">
                 <span class="tag">Scrum Product Owner Certified (SPOC™)</span>
                 <span class="tag">Certified SAFe® Practitioner</span>
                 <span class="tag">TOGAF® Certification</span>
@@ -809,12 +533,12 @@
     <section class="cta" id="contact">
         <div class="container">
             <h2>Let's Connect!</h2>
-            <p>Want to get the whole team on board with AI? Let's talk about AI strategy and governance, a fractional Chief AI Officer, tailored AI training, or speaking engagements.</p>
+            <p>Want to get your whole team on board with AI? Let's talk about AI strategy and governance, a fractional Chief AI Officer, tailored AI training, or speaking engagements.</p>
             <div class="cta-buttons">
-                <a href="https://www.linkedin.com/in/stefanovincenti" target="_blank" class="btn">Connect on LinkedIn</a>
+                <a href="https://www.linkedin.com/in/stefanovincenti" target="_blank" rel="noopener" class="btn">Connect on LinkedIn</a>
                 <a href="mailto:stefano@tryzone.dk" class="btn btn-secondary">Send Email</a>
-                <a href="https://tryzone.dk/" target="_blank" class="btn btn-secondary">TryZone</a>
-                <a href="https://aitrainer.dk/" target="_blank" class="btn btn-secondary">aitrainer.dk</a>
+                <a href="https://tryzone.dk/" target="_blank" rel="noopener" class="btn btn-secondary">TryZone</a>
+                <a href="https://aitrainer.dk/en" target="_blank" rel="noopener" class="btn btn-secondary">aitrainer.dk</a>
             </div>
         </div>
     </section>
@@ -823,14 +547,14 @@
     <footer>
         <div class="container">
             <p>&copy; 2026 Stefano Vincenti. Co-founder, BotTellMe &middot; Partner, TryZone &middot; Founder, aitrainer.dk.</p>
-            <p style="margin-top: 10px; font-size: 0.9em;"><em>AI-assisted, human accountable.</em></p>
-            <p style="margin-top: 10px;">
-                <a href="https://www.linkedin.com/in/stefanovincenti" target="_blank">LinkedIn</a> |
-                <a href="https://tryzone.dk/" target="_blank">TryZone</a> |
-                <a href="https://aitrainer.dk/" target="_blank">aitrainer.dk</a> |
-                <a href="https://bottellme.com/" target="_blank">BotTellMe</a> |
-                <a href="https://stefanovincenti.substack.com/" target="_blank">Newsletter</a> |
-                <a href="https://github.com/StefanoITU" target="_blank">GitHub</a>
+            <p><em>AI-assisted, human accountable.</em></p>
+            <p>
+                <a href="https://www.linkedin.com/in/stefanovincenti" target="_blank" rel="noopener">LinkedIn</a> |
+                <a href="https://tryzone.dk/" target="_blank" rel="noopener">TryZone</a> |
+                <a href="https://aitrainer.dk/en" target="_blank" rel="noopener">aitrainer.dk</a> |
+                <a href="https://bottellme.com/" target="_blank" rel="noopener">BotTellMe</a> |
+                <a href="https://stefanovincenti.substack.com/" target="_blank" rel="noopener">Newsletter</a> |
+                <a href="https://github.com/StefanoITU" target="_blank" rel="noopener">GitHub</a>
             </p>
         </div>
     </footer>
