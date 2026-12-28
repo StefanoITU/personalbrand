@@ -4,7 +4,7 @@
 
 AI Strategy, Governance & Learning | Fractional Chief AI Officer | Partner, TryZone | Founder, aitrainer.dk | Co-founder, BotTellMe | External Lecturer, IT University of Copenhagen & DIS Study Abroad
 
-> *Get your organization ready for AI. From training to execution.*
+> *Get the whole team on board with AI.*
 
 📍 Copenhagen, Denmark
 📧 stefano@tryzone.dk
@@ -23,20 +23,29 @@ I have 25 years of experience with business-critical IT and digital transformati
 
 I am a partner in [TryZone](https://tryzone.dk/), a network of experienced senior consultants helping leaders and teams make change succeed, and co-founder of [BotTellMe](https://bottellme.com/), where we build AI solutions and rapid prototypes.
 
-**AI that creates value. From training to execution.**
+I am independent of Claude, ChatGPT and Microsoft, with deep hands-on expertise in the Microsoft agentic platform.
+
+**I teach and advise companies so AI becomes a natural part of everyone's work.**
 
 ---
 
 ## How I Help
 
-### AI Readiness & Upskilling
-Skills, workflows and governance in practice. AI for Leaders, Microsoft 365 Copilot, Claude training, AI agents, and role-based workshops for developers, product owners, HR, legal and more.
+### AI for the Whole Team
+- Team AI Workflows: two-day live course on Teams
+- On-site workshops for whole teams
+- Role-based workshops: developers, POs, HR, legal
 
-### AI Strategy & Governance
-Fractional Chief AI Officer. Roadmap, portfolio, prioritization and decision-making power. EU AI Act workshops.
+### AI Advisory & Governance
+- Fractional Chief AI Officer
+- Choosing the right AI projects
+- Setting the ground rules for AI use
+- EU AI Act workshops
 
-### AI Architecture & Execution
-From pilot to production, without losing control. AI solution architecture, agentic engineering, vibe coding and AI Readiness Sprints.
+### AI Architecture & Operations
+- From pilot to operations
+- AI solution architecture
+- AI agents & agentic engineering
 
 ### Courses via ITU
 ITU Professional Courses: Learn to use AI agents, Digital Product Development with AI agents.
@@ -44,37 +53,7 @@ ITU Professional Courses: Learn to use AI agents, Digital Product Development wi
 ### Rapid Prototyping & Vibe Coding
 Via BotTellMe: from idea to working AI prototype, fast.
 
-**Popular courses:** AI for Leaders (half-day workshop) · Microsoft 365 Copilot · Cyber Defence with AI Agents (new) · EU AI Act · Agentic Engineering
-
----
-
-## Core Specialties
-
-### AI & Digital Transformation
-- AI strategy and project management
-- Prompt engineering for LLMs
-- Generative AI tools and digital transformation
-- Organizational transformation and reorganization
-
-### Product Management & Innovation
-- Product Ownership and data team leadership
-- Lean Startup practitioner
-- MVP visioning and OKRs
-- Design Thinking
-
-### Process Optimization & Facilitation
-- Strong facilitation skills
-- AI workshops, presentations & training sessions
-- Agile coaching and Release Train Engineering (RTE)
-- Scrum Master training and mentorship
-
----
-
-## Top Skills
-
-- **GitHub** - Expert in version control, GitHub Copilot, and open source collaboration
-- **Vibe Coding** - Collaborative coding and AI-assisted development
-- **Scrum Master** - Certified and experienced in leading agile teams
+**Popular courses:** Team AI Workflows (two-day live course) · AI Workshop in Copenhagen · Microsoft 365 Copilot · Claude · ChatGPT · AI Agents · Cyber Defence with AI Agents
 
 ---
 
@@ -134,8 +113,9 @@ Via BotTellMe: from idea to working AI prototype, fast.
 
 ### aitrainer.dk
 **Founder**
-- Tailored AI programs: from training to execution
-- Courses: AI for Leaders, Microsoft 365 Copilot, Claude, AI Agents, Agentic Engineering, EU AI Act, Cyber defence with AI agents
+- Teaching and advising companies so AI becomes a natural part of everyone's work
+- Team workshops, open courses and advisory, from choosing AI projects to daily operations
+- Courses: Team AI Workflows, Microsoft 365 Copilot, Claude, ChatGPT, AI Agents, Agentic Engineering, EU AI Act, Cyber Defence with AI Agents
 
 ### IT University of Copenhagen & DIS Study Abroad (2020 - Present)
 **External Lecturer - Generative AI, AI Agents & Industrial Software Engineering**
@@ -239,7 +219,7 @@ Master's degree (Laurea) - Economics & Finance (1988-1993)
 
 ## Let's Connect!
 
-Want to get your organization ready for AI? Let's talk about:
+Want to get the whole team on board with AI? Let's talk about:
 - AI strategy and governance
 - A fractional Chief AI Officer
 - Tailored AI training and workshops
